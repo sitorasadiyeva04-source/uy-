@@ -1,0 +1,133 @@
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+.bg{
+    background-color: grey;
+    padding: 24px;
+}
+.navbar{
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+}
+.link{
+    color: white;
+    font-size: 17px;
+}
+
+main{
+    background-color: black;
+}
+
+.section-1{
+    display: flex;
+    flex-direction: column;
+    gap: 47px;
+    align-items: center;
+    justify-content: center;
+}
+h1{
+    color: white;
+    font-size: 40px;
+    font-weight: 700;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+}
+.buy{
+    color: skyblue;
+    font-weight: 700;
+    font-size: 24px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+}
+
+.ota-1{
+    padding: 58px;
+}
+.section-2{
+    width: 539px;
+    height: 432px;
+    display: flex;
+    align-items: center;
+    
+}
+img{
+    margin: auto;
+    
+}
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 50px;
+  padding: 0 20px;
+  position: relative;
+  z-index: 10; /* чтобы было поверх */
+}
+
+.stats div {
+  text-align: center;
+  width: 30%;
+}
+
+.stats h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+}
+.stats p {
+  font-size: 13px;
+  color: #9e9e9e;
+  margin-top: 5px;
+}
+.stats div::after {
+  content: "";
+  display: block;
+  width: 150px;
+  height: 3px;
+  background: linear-gradient(to right, #ff7a18, #ffb347);
+  margin: 12px auto 0;
+  border-radius: 2px;
+}
+.bottom{
+    margin-top: 40px;
+    color: #777;
+    font-size: 11px;
+    text-align: center;
+}
+.socials{
+    margin-bottom: 20px;
+}
+.socials span{
+    margin: 0 10px;
+    font-size: 18px;
+}
+.copyright{
+    margin-bottom: 10px;
+}
+.text a{
+    color: #4da6ff;
+    text-decoration: none;
+}
+.container{
+    width: 600px;
+    margin: 20px auto;
+    background: #1a1a1a #000;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+
+
+
